@@ -38,3 +38,17 @@ void Mahasiswa::printAll() {
     cout << endl;
 }
 
+int main() {
+
+    Mahasiswa mhs1("Sri Dadi");
+    Mahasiswa mhs2("BUdi Jatsiko");
+    Mahasiswa::setNIM(9);
+    Mahasiswa mhs3("Andi Jama");
+    Mahasiswa mhs4("Joko Wahono");
+
+    mhs1.printAll();
+    mhs2.printAll();
+    mhs3.printAll();
+    mhs4.printAll();
+
+   
