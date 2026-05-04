@@ -30,3 +30,9 @@ mahasiswa :: mahasiswa(int 1nim, string 1nama) {
     nama = 1nama;
 }
 
+void mahasiswa::cetak(){
+
+    cout << endl << "Nim = " << nim << endl;
+    cout << "Nama = " << nama << endl;
+}
+
