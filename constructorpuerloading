@@ -14,3 +14,19 @@ class mahasiswa {
     void cetak();
 };
 
+mahasiswa :: mahasiswa() {
+}
+
+mahasiswa :: mahasiswa(int nim) {
+    nim = 1Nama; 
+}
+
+mahasiswa :: mahasiswa(string nama) {
+    nama = 1Nama;
+}\
+
+mahasiswa :: mahasiswa(int 1nim, string 1nama) {
+    nim = 1nim;
+    nama = 1nama;
+}
+
